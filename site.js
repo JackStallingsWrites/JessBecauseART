@@ -31,7 +31,7 @@
     h.textContent = section.title;
     root.appendChild(h);
     const grid = document.createElement("div");
-    grid.className = "gallery";
+    grid.className = section.layout === "squares" ? "gallery squares" : "gallery";
     section.items.forEach((w) => {
       const fig = document.createElement("figure");
       const src = "images/" + w.file;

@@ -2,13 +2,13 @@
 // file: path under images/   alt: what the image shows   caption: title, medium, year (Jessica fills these in)
 // "src" notes the original Drive filename the image came from.
 window.WORKS = [
-  { id: "paintings", title: "Paintings", items: [
-    // The series of four (square acrylics), titled by Jessica
+  { id: "series", title: "A series of four", layout: "squares", items: [
     { file: "paintings/o-the-cat-mom.jpg", src: "IMG_7367.HEIC", alt: "Painting: a blue-faced figure holds a dark cat against red and blue stripes", caption: "O the Cat Mom" },
     { file: "paintings/the-cat-kid-crying.jpg", src: "86773.jpeg", alt: "Painting: a gold figure with tears beside a green snake and a blue face", caption: "The Cat Kid Crying" },
     { file: "paintings/the-lying-woman-with-the-pig.jpg", src: "IMG_9862.HEIC", alt: "Painting: a woman in a pink dress lies on a blue checkered floor beside a pig", caption: "The Lying Woman with the Pig" },
     { file: "paintings/the-child-plucking-a-bird.jpg", src: "86759.jpeg", alt: "Painting: a woman in red beside a child in a black hat on a teal chair", caption: "The Child Plucking a Bird" },
-    // Other paintings
+  ]},
+  { id: "paintings", title: "Paintings", items: [
     { file: "paintings/man-in-suit.jpg", src: "86792.jpeg", alt: "Painting: a man in a gray suit beside a black bird on a checkered ground", caption: "" },
     { file: "paintings/rabbit-with-horn.jpg", src: "86790.jpeg", alt: "Painting: a red rabbit lifting a striped horn against a blue sky", caption: "" },
     { file: "paintings/pig-head.jpg", src: "86769.jpeg", alt: "Painting: a pink pig's head on a teal ground", caption: "" },
@@ -29,7 +29,7 @@ window.WORKS = [
   ]},
   { id: "prints", title: "Prints", items: [
     { file: "prints/blue-face.jpg", src: "86805.jpeg", alt: "Blue relief print of a woman's face with flowing hair", caption: "" },
-    { file: "prints/make-art.jpg", src: "86794.jpeg", alt: "Yellow and purple relief print reading Make Art", caption: "" }
+    { file: "prints/make-art.jpg", src: "86794.jpeg", alt: "Yellow and purple relief print reading Make Art Not War", caption: "" }
   ]},
   { id: "collage", title: "Collage and book art", items: [
     { file: "collage/frankenstein-page.jpg", src: "86775.jpeg", alt: "Altered book page from Frankenstein covered in crayon color", caption: "" },

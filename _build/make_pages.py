@@ -82,6 +82,7 @@ page("portfolio", "Portfolio | Jessica Era Martin", """
 <main class="page">
   <h1>Portfolio</h1>
   <ul class="section-nav">
+    <li><a href="#series">A series of four</a></li>
     <li><a href="#paintings">Paintings</a></li>
     <li><a href="#figure">Figure drawing</a></li>
     <li><a href="#drawings">Pencil and ink</a></li>
