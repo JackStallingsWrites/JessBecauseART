@@ -1,0 +1,176 @@
+"""Generates the static pages so the header and menu stay identical everywhere.
+Run: python3 _build/make_pages.py   (writes the .html files into the site root)"""
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
+         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+         '<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400'
+         '&family=Young+Serif&display=swap" rel="stylesheet">')
+
+MENU = """
+<header class="site-head">
+  <a class="wordmark" href="/">Jessica Era Martin</a>
+  <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+<nav class="menu" id="menu" aria-label="Site" data-open="false">
+  <button class="menu-close" type="button" aria-label="Close menu">&times;</button>
+  <ul>
+    <li><a href="/portfolio">Portfolio</a></li>
+    <li><a href="/cv">CV</a></li>
+    <li><a href="/project">Project</a></li>
+  </ul>
+  <p class="menu-note">Poems are sent by request only, by email or on paper.
+  <a href="mailto:EMAIL_TBD">Ask for them</a>.</p>
+</nav>
+"""
+
+
+def page(slug, title, body, body_class="", scripts=("site.js",), desc=""):
+    s = "".join(f'<script src="/{x}" defer></script>' for x in scripts)
+    html = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc or 'Jessica Era Martin: painter, poet and book artist in Charlotte, North Carolina.'}">
+{FONTS}
+<link rel="stylesheet" href="/styles.css">
+{s}
+</head>
+<body class="{body_class}">
+{MENU}
+{body}
+</body>
+</html>
+"""
+    (ROOT / f"{slug}.html").write_text(html)
+
+
+# ---------- Home ----------
+page("index", "Jessica Era Martin", """
+<main>
+  <div>
+    <div class="petey">
+      <img src="/images/petey-placeholder.jpg" alt="Petey, a drawing of a cat by Jessica Era Martin" width="560" height="560">
+      <a class="bellybutton" href="/page-69" aria-label="Press Petey's bellybutton">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 12 C78 10 92 34 88 56 C84 80 60 92 40 86 C18 80 8 58 14 38 C20 20 40 10 58 14"/></svg>
+      </a>
+    </div>
+    <p class="petey-hint">Press the bellybutton, or open the menu.</p>
+  </div>
+</main>
+""", body_class="home")
+
+# ---------- Page 69 ----------
+page("page-69", "Page 69 | Jessica Era Martin", """
+<main class="book">
+  <p>You pressed Petey's bellybutton. Petey is not sorry, and neither are you.</p>
+  <p>Before you stands a painter, a poet and a binder of books. Choose.</p>
+  <p class="choice">If you want to see the paintings, drawings and prints, <a href="/portfolio">turn to page 12</a>.</p>
+  <p class="choice">If you want to know where the work has hung, <a href="/cv">turn to page 31</a>.</p>
+  <p class="choice">If you want to know what she's making next, <a href="/project">turn to page 47</a>.</p>
+  <p class="folio">69</p>
+</main>
+""")
+
+# ---------- Portfolio ----------
+page("portfolio", "Portfolio | Jessica Era Martin", """
+<main class="page">
+  <h1>Portfolio</h1>
+  <ul class="section-nav">
+    <li><a href="#paintings">Paintings</a></li>
+    <li><a href="#figure">Figure drawing</a></li>
+    <li><a href="#drawings">Pencil and ink</a></li>
+    <li><a href="#prints">Prints</a></li>
+    <li><a href="#collage">Collage and book art</a></li>
+  </ul>
+  <div id="portfolio"></div>
+</main>
+<dialog class="lightbox" id="lightbox" aria-label="Enlarged image">
+  <button class="close" type="button" aria-label="Close">&times;</button>
+  <img src="" alt="">
+  <p></p>
+</dialog>
+""", scripts=("works.js", "site.js"))
+
+# ---------- CV ----------
+page("cv", "CV | Jessica Era Martin", """
+<main class="page"><div class="prose">
+  <h1>CV</h1>
+  <p class="lede">Jessica Era Martin is a painter, poet and book artist in Charlotte, North Carolina.</p>
+
+  <h2>Education</h2>
+  <p>MFA, Creative Writing (Poetry), Queens University of Charlotte, 2021</p>
+
+  <h2>Exhibitions</h2>
+  <dl class="cv-year"><dt>2026</dt>
+    <dd><em>Free For All</em>, Hart Witzen Gallery, Charlotte</dd>
+    <dd>Blue Goose juried exhibition, third place</dd>
+    <dd>Queen City Art</dd></dl>
+  <dl class="cv-year"><dt>2023</dt>
+    <dd><em>Ode to the Figure</em>, group exhibition of figure work by Carolinas artists</dd></dl>
+  <dl class="cv-year"><dt>2018</dt>
+    <dd><em>Free For All</em>, Hart Witzen Gallery, Charlotte</dd></dl>
+  <dl class="cv-year"><dt>2017–20</dt>
+    <dd>C3 Lab, Charlotte: studio artist; large-scale work in gallery shows</dd></dl>
+  <dl class="cv-year"><dt>2017</dt>
+    <dd>ArtFields, Lake City, SC: <em>Pick Up the Phone</em></dd></dl>
+  <dl class="cv-year"><dt>2016</dt>
+    <dd>Gallery 22: photography and poetry collages</dd></dl>
+
+  <h2>Public installations</h2>
+  <ul class="cv-list">
+    <li>Poetry on the exterior of C3 Lab, with Historic South End, Charlotte</li>
+    <li>Charlotte Poetry Stop, a rotating exhibit of poems around the city</li>
+  </ul>
+
+  <h2>Awards</h2>
+  <ul class="cv-list">
+    <li>Third place, Blue Goose juried exhibition, 2026</li>
+    <li>Honorable Mention, North Carolina state poetry contest, 2022</li>
+  </ul>
+
+  <h2>Publications</h2>
+  <h3>Poetry</h3>
+  <p><em>Vital Sparks</em>, <em>Poor Yorick</em>, <em>Sheepshead Review</em>, and others</p>
+  <h3>Books</h3>
+  <ul class="cv-list">
+    <li><em>Chess Openings for Beginners</em>, Callisto, 2022</li>
+    <li><em>Learn to Play Chess</em>, CICO Books, 2021 (first published as <em>My First Chess Book</em>, 2014)</li>
+    <li><em>How to Play Chess for Kids</em>, Callisto Kids, 2019</li>
+    <li><em>Chess Strategy for Beginners</em>, Callisto</li>
+  </ul>
+
+  <h2>Book arts</h2>
+  <p>Zines and hand bookbinding, ongoing</p>
+
+  <h2>Teaching and community</h2>
+  <ul class="cv-list">
+    <li>Founder, Over the Chessboard, 2008 to present</li>
+    <li>Chess instructor for more than 20 years; coached teams in three states to state and national championships</li>
+    <li>Former Vice President of Scholastic Chess, North Carolina Chess Association</li>
+  </ul>
+</div></main>
+""")
+
+# ---------- Project ----------
+page("project", "Project | Jessica Era Martin", """
+<main class="page">
+  <h1>Illustrating the memoir</h1>
+  <div class="project-hero">
+    <img src="/images/collage/frankenstein-page.jpg" alt="Altered book page from Frankenstein covered in crayon color">
+    <div class="prose">
+      <p class="lede">A finished memoir in poems and prose, rebuilt by hand into a bound, collaged, illustrated book that can live in both the art world and the literary world.</p>
+      <p class="todo">Jessica's statement goes here, in her words.</p>
+      <h2>The work toward it</h2>
+      <p>Collage, image, poetry and bookbinding, the four practices the book will join. See <a href="/portfolio#collage">collage and book art</a> in the portfolio.</p>
+    </div>
+  </div>
+</main>
+""")
+
+print("pages written")

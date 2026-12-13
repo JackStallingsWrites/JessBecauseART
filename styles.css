@@ -1,0 +1,157 @@
+/* JessBecauseART.com — Studio by Jack */
+:root {
+  --paper: #FBFAF7;
+  --ink: #1F1A2B;
+  --marker: #A3195B;
+  --cobalt: #2742A6;
+  --quiet: #6E6A78;
+  --rule: #E3E0E6;
+  --display: "Young Serif", Georgia, serif;
+  --body: "Atkinson Hyperlegible", "Helvetica Neue", Arial, sans-serif;
+  --measure: 38rem;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--ink); text-decoration-color: var(--marker); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { color: var(--marker); }
+:focus-visible { outline: 3px solid var(--cobalt); outline-offset: 3px; border-radius: 2px; }
+
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.15; margin: 0 0 .5em; }
+h1 { font-size: clamp(2rem, 5vw, 3.25rem); }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin-top: 2.5rem; }
+h3 { font-size: 1.2rem; }
+
+/* ---------- Header + menu ---------- */
+.site-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.25rem clamp(1rem, 4vw, 2.5rem);
+}
+.wordmark { font-family: var(--display); font-size: 1.15rem; text-decoration: none; }
+.wordmark:hover { color: var(--ink); }
+.menu-btn {
+  background: none; border: 0; padding: .5rem; cursor: pointer; color: var(--ink);
+  display: grid; gap: 5px;
+}
+.menu-btn span { display: block; width: 28px; height: 3px; background: currentColor; border-radius: 3px; }
+.menu-btn span:nth-child(2) { width: 22px; justify-self: end; }
+.menu-btn:hover { color: var(--marker); }
+
+.menu {
+  position: fixed; inset: 0; z-index: 50;
+  background: var(--paper);
+  display: none; flex-direction: column; justify-content: center;
+  padding: 2rem clamp(1.5rem, 8vw, 6rem);
+}
+.menu[data-open="true"] { display: flex; }
+.menu ul { list-style: none; margin: 0; padding: 0; }
+.menu li a {
+  font-family: var(--display); font-size: clamp(2.25rem, 8vw, 4.5rem);
+  text-decoration: none; line-height: 1.25;
+}
+.menu li a:hover { color: var(--marker); }
+.menu .menu-note { margin-top: 2rem; color: var(--quiet); max-width: 28rem; }
+.menu-close {
+  position: absolute; top: 1.25rem; right: clamp(1rem, 4vw, 2.5rem);
+  background: none; border: 0; font-size: 2.25rem; line-height: 1; cursor: pointer; color: var(--ink);
+}
+
+/* ---------- Home: Petey ---------- */
+.home main {
+  min-height: calc(100vh - 80px);
+  display: grid; place-items: center;
+  padding: 0 1rem 3rem;
+}
+.petey {
+  position: relative;
+  width: min(78vw, 68vh, 560px);
+}
+.petey img { width: 100%; height: auto; }
+/* bellybutton: position set per image with --bx / --by (percent of the image) */
+.bellybutton {
+  --bx: 54%; --by: 60%;
+  position: absolute; left: var(--bx); top: var(--by);
+  width: 18%; aspect-ratio: 1; transform: translate(-50%, -50%);
+  display: block; border-radius: 50%;
+}
+.bellybutton svg { width: 140%; height: 140%; margin: -20%; overflow: visible; }
+.bellybutton path {
+  fill: none; stroke: var(--marker); stroke-width: 3; stroke-linecap: round;
+  stroke-dasharray: 260; stroke-dashoffset: 260;
+  animation: draw 1.4s ease-out 1s forwards;
+}
+.bellybutton:hover path, .bellybutton:focus-visible path { stroke-width: 4.5; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+.petey-hint {
+  margin-top: 1rem; text-align: center; color: var(--quiet); font-size: .95rem;
+}
+
+/* ---------- Page 69: the adventure ---------- */
+.book {
+  max-width: var(--measure); margin: 2rem auto 4rem; padding: 0 1.25rem;
+  font-family: var(--display); font-size: 1.25rem; line-height: 1.6;
+}
+.book p { margin: 0 0 1.25em; }
+.book .choice { padding-left: 1.25rem; border-left: 3px solid var(--marker); }
+.book .choice a { text-decoration-thickness: 2px; }
+.book .folio {
+  margin-top: 4rem; text-align: center; font-size: 1rem; color: var(--quiet);
+}
+
+/* ---------- Text pages ---------- */
+.page { max-width: 64rem; margin: 0 auto; padding: 1rem clamp(1rem, 4vw, 2.5rem) 5rem; }
+.prose { max-width: var(--measure); }
+.prose p { margin: 0 0 1em; }
+.lede { font-size: 1.2rem; }
+
+.cv-year { display: grid; grid-template-columns: 5.5rem 1fr; gap: 0 1.25rem; margin: 0 0 1rem; }
+.cv-year dt { font-family: var(--display); color: var(--marker); grid-column: 1; grid-row: 1 / span 20; }
+.cv-year dd { margin: 0 0 .35rem; grid-column: 2; }
+.cv-list { padding-left: 1.1rem; margin: 0; }
+.cv-list li { margin-bottom: .4rem; }
+
+/* ---------- Portfolio ---------- */
+.section-nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+.gallery { columns: 3 16rem; column-gap: 1.25rem; }
+.gallery figure { break-inside: avoid; margin: 0 0 1.25rem; }
+.gallery button {
+  display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in;
+}
+.gallery figcaption { font-size: .9rem; color: var(--quiet); margin-top: .4rem; }
+.missing {
+  aspect-ratio: 4 / 3; display: grid; place-items: center; text-align: center;
+  border: 2px dashed var(--rule); color: var(--quiet); font-size: .9rem; padding: 1rem;
+}
+
+dialog.lightbox {
+  border: 0; padding: 0; background: transparent; max-width: 94vw; max-height: 94vh;
+}
+dialog.lightbox::backdrop { background: rgba(31, 26, 43, .92); }
+dialog.lightbox img { max-width: 94vw; max-height: 86vh; width: auto; margin: 0 auto; }
+dialog.lightbox p { color: #fff; text-align: center; margin: .75rem 0 0; }
+dialog.lightbox .close {
+  position: fixed; top: 1rem; right: 1.25rem; background: none; border: 0;
+  color: #fff; font-size: 2.25rem; cursor: pointer;
+}
+
+/* ---------- Project ---------- */
+.project-hero { display: grid; gap: 2rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 52rem) {
+  .project-hero { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: start; }
+}
+.todo { background: #FBEAF1; border-left: 3px solid var(--marker); padding: .75rem 1rem; }
+
+.site-foot { padding: 2rem clamp(1rem, 4vw, 2.5rem); color: var(--quiet); font-size: .9rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bellybutton path { animation: none; stroke-dashoffset: 0; }
+}
