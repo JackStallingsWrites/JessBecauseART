@@ -23,7 +23,7 @@ MENU = """
     <li><a href="/project">Project</a></li>
   </ul>
   <p class="menu-note">Poems are sent by request only, by email or on paper.
-  <a href="mailto:EMAIL_TBD">Ask for them</a>.</p>
+  <a href="mailto:overthechessboard@gmail.com?subject=Poems">Ask for them</a>.</p>
 </nav>
 """
 
