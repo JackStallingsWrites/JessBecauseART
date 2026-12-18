@@ -73,14 +73,14 @@ h3 { font-size: 1.2rem; }
 }
 .petey {
   position: relative;
-  width: min(78vw, 68vh, 560px);
+  width: min(92vw, 860px, calc(72vh * 1.386));
 }
 .petey img { width: 100%; height: auto; }
 /* bellybutton: position set per image with --bx / --by (percent of the image) */
 .bellybutton {
-  --bx: 54%; --by: 60%;
+  --bx: 57%; --by: 55%;
   position: absolute; left: var(--bx); top: var(--by);
-  width: 18%; aspect-ratio: 1; transform: translate(-50%, -50%);
+  width: max(11%, 44px); aspect-ratio: 1; transform: translate(-50%, -50%);
   display: block; border-radius: 50%;
 }
 .bellybutton svg { width: 140%; height: 140%; margin: -20%; overflow: visible; }

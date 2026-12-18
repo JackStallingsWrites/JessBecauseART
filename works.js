@@ -25,7 +25,7 @@ window.WORKS = [
   { id: "drawings", title: "Pencil and ink", items: [
     { file: "drawings/horse.jpg", src: "IMG_8276.HEIC", alt: "Pencil drawing of a running horse", caption: "" },
     { file: "drawings/animals-brown-ink.jpg", src: "86781.jpeg", alt: "Brown ink drawing of animals", caption: "" },
-    { file: "drawings/stretching-cat.jpg", src: "20261213_150103.jpg (Jack photo, glare retouched)", alt: "Ink and watercolor of a striped cat stretching on green grass under a red sky", caption: "" }
+    { file: "drawings/stretching-cat.jpg", src: "20261213_150103.jpg (Jack photo, glare retouched)", alt: "Ink and watercolor of Petey, a striped cat stretching on green grass under a red sky", caption: "Petey" }
   ]},
   { id: "prints", title: "Prints", items: [
     { file: "prints/blue-face.jpg", src: "86805.jpeg", alt: "Blue relief print of a woman's face with flowing hair", caption: "" },
