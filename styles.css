@@ -161,3 +161,6 @@ dialog.lightbox .close {
 .gallery.squares figure { margin: 0; }
 .gallery.squares img { aspect-ratio: 1; object-fit: cover; width: 100%; }
 @media (max-width: 40rem) { .gallery.squares { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Page numbers: the site reads as a book (12 portfolio, 31 CV, 47 project, 69 the adventure) */
+.page > .folio { margin: 4rem 0 0; text-align: center; font-family: var(--display); color: var(--quiet); }

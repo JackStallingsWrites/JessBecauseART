@@ -90,6 +90,7 @@ page("portfolio", "Portfolio | Jessica Era Martin", """
     <li><a href="#collage">Collage and book art</a></li>
   </ul>
   <div id="portfolio"></div>
+  <p class="folio">12</p>
 </main>
 <dialog class="lightbox" id="lightbox" aria-label="Enlarged image">
   <button class="close" type="button" aria-label="Close">&times;</button>
@@ -121,7 +122,8 @@ page("cv", "CV | Jessica Era Martin", """
   <dl class="cv-year"><dt>2017</dt>
     <dd>ArtFields, Lake City, SC: <em>Pick Up the Phone</em></dd></dl>
   <dl class="cv-year"><dt>2016</dt>
-    <dd>Gallery 22: photography and poetry collages</dd></dl>
+    <dd>Gallery 22: photography and poetry collages</dd>
+    <dd><a href="https://jprescott8.wixsite.com/jeramartin/holocaust-family-project"><em>Holocaust Family Project</em></a>, part one: a recorded conversation with her uncle George Evers, a survivor of Auschwitz and Buchenwald</dd></dl>
 
   <h2>Public installations</h2>
   <ul class="cv-list">
@@ -137,7 +139,10 @@ page("cv", "CV | Jessica Era Martin", """
 
   <h2>Publications</h2>
   <h3>Poetry</h3>
-  <p><em>Vital Sparks</em>, <em>Poor Yorick</em>, <em>Sheepshead Review</em>, and others</p>
+  <ul class="cv-list">
+    <li><a href="https://pooryorickjournal.com/martin-lead/">“Lead: Three Poems”</a>, <em>Poor Yorick</em>, 2021</li>
+    <li>Also in <em>Vital Sparks</em> and <em>Sheepshead Review</em></li>
+  </ul>
   <h3>Books</h3>
   <ul class="cv-list">
     <li><em>Chess Openings for Beginners</em>, Callisto, 2022</li>
@@ -155,7 +160,9 @@ page("cv", "CV | Jessica Era Martin", """
     <li>Chess instructor for more than 20 years; coached teams in three states to state and national championships</li>
     <li>Former Vice President of Scholastic Chess, North Carolina Chess Association</li>
   </ul>
-</div></main>
+</div>
+  <p class="folio">31</p>
+</main>
 """)
 
 # ---------- Project ----------
@@ -166,11 +173,14 @@ page("project", "Project | Jessica Era Martin", """
     <img src="/images/collage/frankenstein-page.jpg" alt="Altered book page from Frankenstein covered in crayon color">
     <div class="prose">
       <p class="lede">A finished memoir in poems and prose, rebuilt by hand into a bound, collaged, illustrated book that can live in both the art world and the literary world.</p>
-      <p class="todo">Jessica's statement goes here, in her words.</p>
-      <h2>The work toward it</h2>
-      <p>Collage, image, poetry and bookbinding, the four practices the book will join. See <a href="/portfolio#collage">collage and book art</a> in the portfolio.</p>
+      <p>The book joins four practices she already works in: painting and drawing, poetry and prose, collage, and hand bookbinding. See <a href="/portfolio#collage">collage and book art</a> in the portfolio.</p>
+
+      <h2>Where it begins</h2>
+      <p><a href="https://jprescott8.wixsite.com/jeramartin/holocaust-family-project"><em>Holocaust Family Project</em></a> (2016). Jessica met her uncle George Evers, a survivor of Auschwitz and Buchenwald, for the first time in 2016 and recorded a 45-minute conversation with him, titled <em>Luck, Pure Unadulterated Luck</em>. It was the first part of an exhibit.</p>
+      <p><a href="https://pooryorickjournal.com/martin-lead/">“Lead: Three Poems”</a> in <em>Poor Yorick</em> (2021): a marriage ending, and a family's home poisoned with lead.</p>
     </div>
   </div>
+  <p class="folio">47</p>
 </main>
 """)
 
