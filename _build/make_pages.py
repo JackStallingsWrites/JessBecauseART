@@ -20,7 +20,7 @@ MENU = """
   <ul>
     <li><a href="/portfolio">Portfolio</a></li>
     <li><a href="/cv">CV</a></li>
-    <li><a href="/project">Project</a></li>
+    <li><a href="/future-projects">Future projects</a></li>
   </ul>
   <p class="menu-note">Poems are sent by request only, by email or on paper.
   <a href="mailto:jess@jessbecauseart.com?subject=Poems">Ask for them</a>.</p>
@@ -72,7 +72,7 @@ page("page-69", "Page 69 | Jessica Era Martin", """
   <p>Before you stands a painter, a poet and a binder of books. Choose.</p>
   <p class="choice">If you want to see the paintings, drawings and prints, <a href="/portfolio">turn to page 12</a>.</p>
   <p class="choice">If you want to know where the work has hung, <a href="/cv">turn to page 31</a>.</p>
-  <p class="choice">If you want to know what she's making next, <a href="/project">turn to page 47</a>.</p>
+  <p class="choice">If you want to know what she's making next, <a href="/future-projects">turn to page 47</a>.</p>
   <p class="folio">69</p>
 </main>
 """)
@@ -166,20 +166,44 @@ page("cv", "CV | Jessica Era Martin", """
 """)
 
 # ---------- Project ----------
-page("project", "Project | Jessica Era Martin", """
+page("future-projects", "Future projects | Jessica Era Martin", """
 <main class="page">
-  <h1>Illustrating the memoir</h1>
+  <h1>Future projects</h1>
   <div class="project-hero">
     <img src="/images/collage/frankenstein-page.jpg" alt="Altered book page from Frankenstein covered in crayon color">
     <div class="prose">
+      <h2 style="margin-top:0">Illustrating the memoir</h2>
       <p class="lede">A finished memoir in poems and prose, rebuilt by hand into a bound, collaged, illustrated book that can live in both the art world and the literary world.</p>
       <p>The book joins four practices she already works in: painting and drawing, poetry and prose, collage, and hand bookbinding. See <a href="/portfolio#collage">collage and book art</a> in the portfolio.</p>
-
-      <h2>Where it begins</h2>
+      <h3>Where it begins</h3>
       <p><a href="https://jprescott8.wixsite.com/jeramartin/holocaust-family-project"><em>Holocaust Family Project</em></a> (2016). Jessica met her uncle George Evers, a survivor of Auschwitz and Buchenwald, for the first time in 2016 and recorded a 45-minute conversation with him, titled <em>Luck, Pure Unadulterated Luck</em>. It was the first part of an exhibit.</p>
       <p><a href="https://pooryorickjournal.com/martin-lead/">“Lead: Three Poems”</a> in <em>Poor Yorick</em> (2021): a marriage ending, and a family's home poisoned with lead.</p>
     </div>
   </div>
+
+  <h2>Also ahead</h2>
+  <ul class="ahead">
+    <li>
+      <p class="when">Spring 2027, fingers crossed</p>
+      <h3>Goodyear Arts residency</h3>
+      <p>Six weeks in a private studio in Charlotte to build the memoir into a book, with a public showcase at the end.</p>
+    </li>
+    <li>
+      <p class="when">Starting this winter</p>
+      <h3>A walk through Thoreau</h3>
+      <p>With <a href="https://jackstallings.com">Taste &amp; See Jack</a>.</p>
+    </li>
+    <li>
+      <p class="when">Every Thursday night</p>
+      <h3>Chess in Plaza Midwood</h3>
+      <p>A weekly chess night.</p>
+    </li>
+    <li>
+      <p class="when">Year round</p>
+      <h3>Over the Chessboard</h3>
+      <p>Lessons, clubs, tournaments and summer camps for players of every level. <a href="https://overthechessboard.com">overthechessboard.com</a></p>
+    </li>
+  </ul>
   <p class="folio">47</p>
 </main>
 """)

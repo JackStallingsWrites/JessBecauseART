@@ -78,9 +78,9 @@ h3 { font-size: 1.2rem; }
 .petey img { width: 100%; height: auto; }
 /* bellybutton: position set per image with --bx / --by (percent of the image) */
 .bellybutton {
-  --bx: 57%; --by: 55%;
+  --bx: 59%; --by: 60.5%;
   position: absolute; left: var(--bx); top: var(--by);
-  width: max(11%, 44px); aspect-ratio: 1; transform: translate(-50%, -50%);
+  width: max(8%, 40px); aspect-ratio: 1; transform: translate(-50%, -50%);
   display: block; border-radius: 50%;
 }
 .bellybutton svg { width: 140%; height: 140%; margin: -20%; overflow: visible; }
@@ -164,3 +164,11 @@ dialog.lightbox .close {
 
 /* Page numbers: the site reads as a book (12 portfolio, 31 CV, 47 project, 69 the adventure) */
 .page > .folio { margin: 4rem 0 0; text-align: center; font-family: var(--display); color: var(--quiet); }
+
+/* Future projects: the list below the memoir */
+.ahead { list-style: none; padding: 0; margin: 0; max-width: var(--measure); }
+.ahead li { padding: 1.1rem 0; border-top: 1px solid var(--rule); }
+.ahead li:last-child { border-bottom: 1px solid var(--rule); }
+.ahead h3 { margin: 0 0 .2rem; }
+.ahead p { margin: 0; }
+.ahead .when { color: var(--marker); font-family: var(--display); font-size: .95rem; margin-bottom: .25rem; }
