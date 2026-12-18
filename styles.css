@@ -74,14 +74,14 @@ h3 { font-size: 1.2rem; }
 }
 .petey {
   position: relative;
-  width: min(92vw, 860px, calc(72vh * 1.386));
+  width: min(82vw, 66vh, 560px);
 }
 .petey img { width: 100%; height: auto; }
 /* bellybutton: position set per image with --bx / --by (percent of the image) */
 .bellybutton {
-  --bx: 60.5%; --by: 56.5%;
+  --bx: 58%; --by: 61%;
   position: absolute; left: var(--bx); top: var(--by);
-  width: max(8%, 40px); aspect-ratio: 1; transform: translate(-50%, -50%);
+  width: max(15%, 44px); aspect-ratio: 1; transform: translate(-50%, -50%);
   display: block; border-radius: 50%;
 }
 .bellybutton svg { width: 140%; height: 140%; margin: -20%; overflow: visible; }
@@ -102,8 +102,6 @@ h3 { font-size: 1.2rem; }
   font-family: var(--display); font-size: 1.25rem; line-height: 1.6;
 }
 .book p { margin: 0 0 1.25em; }
-.book .choice { padding-left: 1.25rem; border-left: 3px solid var(--marker); }
-.book .choice a { text-decoration-thickness: 2px; }
 .book .folio {
   margin-top: 4rem; text-align: center; font-size: 1rem; color: var(--quiet);
 }
@@ -176,9 +174,17 @@ dialog.lightbox .close {
 
 /* Her colors, taken from the series of four */
 :root { --teal: #1E8C86; --red: #D32F2F; --blue: #2742A6; }
-.book .choice:nth-of-type(3) { border-left-color: var(--teal); }
-.book .choice:nth-of-type(4) { border-left-color: var(--red); }
-.book .choice:nth-of-type(5) { border-left-color: var(--blue); }
+.choices { display: grid; gap: .9rem; margin: 1.75rem 0 0; }
+.book .choice {
+  display: block; text-decoration: none; padding: 1rem 1.25rem; border: 2px solid var(--rule);
+  border-left: 8px solid var(--marker); border-radius: 4px; background: #fff;
+}
+.book .choice:hover { background: #FDF3F7; border-top-color: var(--marker); border-right-color: var(--marker); border-bottom-color: var(--marker); }
+.choice-title { display: block; font-family: var(--display); font-size: 1.6rem; line-height: 1.2; color: var(--ink); }
+.choice-line { display: block; font-family: var(--body); font-size: 1rem; color: var(--quiet); margin-top: .2rem; }
+.book .choice:nth-child(1) { border-left-color: var(--teal); }
+.book .choice:nth-child(2) { border-left-color: var(--red); }
+.book .choice:nth-child(3) { border-left-color: var(--blue); }
 
 /* Petey says it, as Jess said he would */
 .bellybutton::after {
@@ -224,3 +230,5 @@ dialog.lightbox .nav:hover { color: var(--marker); }
   .cv-art figure:nth-child(1) { transform: rotate(-1.5deg); }
   .cv-art figure:nth-child(3) { transform: rotate(1.2deg); }
 }
+
+.home main > div { display: flex; flex-direction: column; align-items: center; }

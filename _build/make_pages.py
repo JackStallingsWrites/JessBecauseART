@@ -62,12 +62,12 @@ page("index", "Jessica Era Martin", """
   <h1 class="sr-only">Jessica Era Martin: Jess Because Art</h1>
   <div>
     <div class="petey">
-      <img src="/images/petey.jpg" alt="Petey, a striped cat stretching out on green grass under a red sky, ink and watercolor by Jessica Era Martin" width="1388" height="998">
+      <img src="/images/petey-sketch.jpg" alt="Petey the cat, drawn by Jessica in magenta marker on her whiteboard" width="380" height="380">
       <a class="bellybutton" href="/page-69" aria-label="Press Petey's bellybutton" data-say="Woo-hoo!">
         <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 12 C78 10 92 34 88 56 C84 80 60 92 40 86 C18 80 8 58 14 38 C20 20 40 10 58 14"/></svg>
       </a>
     </div>
-    <p class="petey-hint">Press the bellybutton, or open the menu.</p>
+    <p class="petey-hint">Press Petey's bellybutton to choose your own adventure. Or open the menu, top right.</p>
   </div>
 </main>
 """, body_class="home")
@@ -77,10 +77,12 @@ page("page-69", "Page 69 | Jessica Era Martin", """
 <main class="book">
   <h1 class="sr-only">Page 69</h1>
   <p>You pressed Petey's bellybutton. Petey is not sorry, and neither are you.</p>
-  <p>Before you stands a painter, a poet and a binder of books. Choose.</p>
-  <p class="choice">If you want to see the paintings, drawings and prints, <a href="/portfolio">turn to page 12</a>.</p>
-  <p class="choice">If you want to know where the work has hung, <a href="/cv">turn to page 31</a>.</p>
-  <p class="choice">If you want to know what she's making next, <a href="/future-projects">turn to page 47</a>.</p>
+  <p>Before you stands a painter, a poet and a binder of books. Choose where to go.</p>
+  <nav class="choices" aria-label="Choose a page">
+    <a class="choice" href="/portfolio"><span class="choice-title">Portfolio</span><span class="choice-line">See the paintings, drawings and prints. Turn to page 12.</span></a>
+    <a class="choice" href="/cv"><span class="choice-title">CV</span><span class="choice-line">Where the work has hung. Turn to page 31.</span></a>
+    <a class="choice" href="/future-projects"><span class="choice-title">Future projects</span><span class="choice-line">What she's making next. Turn to page 47.</span></a>
+  </nav>
   <p class="folio">69</p>
 </main>
 """)
