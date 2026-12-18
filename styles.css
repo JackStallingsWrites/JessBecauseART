@@ -195,3 +195,5 @@ dialog.lightbox .close {
 @media (min-width: 52rem) { .her-words { grid-template-columns: 340px minmax(0, 1fr); gap: 2.5rem; } .her-words h2 { margin-top: 0; } }
 @media (prefers-reduced-motion: reduce) { .bellybutton::after { transition: none; } }
 .pull { margin: 0 0 1rem; padding-left: 1.25rem; border-left: 3px solid var(--marker); font-family: var(--display); font-size: 1.35rem; line-height: 1.4; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.gallery img { width: 100%; height: auto; }

@@ -40,6 +40,11 @@ def page(slug, title, body, body_class="", scripts=("site.js",), desc=""):
 {FONTS}
 <link rel="stylesheet" href="/styles.css">
 <link rel="icon" href="/images/favicon.png">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc or 'Jessica Era Martin: painter, poet and book artist in Charlotte, North Carolina.'}">
+<meta property="og:image" content="https://jessbecauseart.com/images/petey-share.jpg">
+<meta property="og:url" content="https://jessbecauseart.com/{'' if slug=='index' else slug}">
+<meta name="twitter:card" content="summary_large_image">
 {s}
 </head>
 <body class="{body_class}">
@@ -54,6 +59,7 @@ def page(slug, title, body, body_class="", scripts=("site.js",), desc=""):
 # ---------- Home ----------
 page("index", "Jessica Era Martin", """
 <main>
+  <h1 class="sr-only">Jessica Era Martin: Jess Because Art</h1>
   <div>
     <div class="petey">
       <img src="/images/petey.jpg" alt="Petey, a striped cat stretching out on green grass under a red sky, ink and watercolor by Jessica Era Martin" width="1388" height="998">
@@ -69,6 +75,7 @@ page("index", "Jessica Era Martin", """
 # ---------- Page 69 ----------
 page("page-69", "Page 69 | Jessica Era Martin", """
 <main class="book">
+  <h1 class="sr-only">Page 69</h1>
   <p>You pressed Petey's bellybutton. Petey is not sorry, and neither are you.</p>
   <p>Before you stands a painter, a poet and a binder of books. Choose.</p>
   <p class="choice">If you want to see the paintings, drawings and prints, <a href="/portfolio">turn to page 12</a>.</p>
@@ -95,7 +102,7 @@ page("portfolio", "Portfolio | Jessica Era Martin", """
 </main>
 <dialog class="lightbox" id="lightbox" aria-label="Enlarged image">
   <button class="close" type="button" aria-label="Close">&times;</button>
-  <img src="" alt="">
+  <img alt="">
   <p></p>
 </dialog>
 """, scripts=("works.js", "site.js"))
