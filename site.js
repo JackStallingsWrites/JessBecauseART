@@ -24,6 +24,15 @@
   const box = document.getElementById("lightbox");
   const boxImg = box.querySelector("img");
   const boxCap = box.querySelector("p");
+  const all = [];
+  let cur = 0;
+  function show(i) {
+    cur = (i + all.length) % all.length;
+    const w = all[cur];
+    boxImg.src = "/images/" + w.file;
+    boxImg.alt = w.alt;
+    boxCap.textContent = w.caption || "";
+  }
 
   window.WORKS.forEach((section) => {
     const h = document.createElement("h2");
@@ -49,12 +58,8 @@
         m.textContent = "Image coming: " + w.alt;
         b.replaceWith(m);
       };
-      b.addEventListener("click", () => {
-        boxImg.src = src;
-        boxImg.alt = w.alt;
-        boxCap.textContent = w.caption || "";
-        box.showModal();
-      });
+      const idx = all.push(w) - 1;
+      b.addEventListener("click", () => { show(idx); box.showModal(); });
       fig.appendChild(b);
       if (w.caption) {
         const c = document.createElement("figcaption");
@@ -67,5 +72,18 @@
   });
 
   box.querySelector(".close").addEventListener("click", () => box.close());
+  box.querySelector(".prev").addEventListener("click", () => show(cur - 1));
+  box.querySelector(".next").addEventListener("click", () => show(cur + 1));
+  box.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") show(cur - 1);
+    if (e.key === "ArrowRight") show(cur + 1);
+  });
+  let x0 = null;
+  box.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener("touchend", (e) => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1));
+  });
   box.addEventListener("click", (e) => { if (e.target === box) box.close(); });
 })();

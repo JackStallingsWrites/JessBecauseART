@@ -93,6 +93,7 @@ page("portfolio", "Portfolio | Jessica Era Martin", """
     <li><a href="#series">A series of four</a></li>
     <li><a href="#paintings">Paintings</a></li>
     <li><a href="#figure">Figure drawing</a></li>
+    <li><a href="#watercolor">Watercolor</a></li>
     <li><a href="#drawings">Pencil and ink</a></li>
     <li><a href="#prints">Prints</a></li>
     <li><a href="#collage">Collage and book art</a></li>
@@ -102,6 +103,8 @@ page("portfolio", "Portfolio | Jessica Era Martin", """
 </main>
 <dialog class="lightbox" id="lightbox" aria-label="Enlarged image">
   <button class="close" type="button" aria-label="Close">&times;</button>
+  <button class="nav prev" type="button" aria-label="Previous piece">&#8249;</button>
+  <button class="nav next" type="button" aria-label="Next piece">&#8250;</button>
   <img alt="">
   <p></p>
 </dialog>
@@ -109,9 +112,10 @@ page("portfolio", "Portfolio | Jessica Era Martin", """
 
 # ---------- CV ----------
 page("cv", "CV | Jessica Era Martin", """
-<main class="page"><div class="prose">
+<main class="page cv-page"><div class="prose">
   <h1>CV</h1>
-  <p class="lede">Jessica Era Martin is a painter, poet and book artist in Charlotte, North Carolina.</p>
+  <p class="cv-tagline">Painter. Poet. Bookbinder. Chess teacher.</p>
+  <p class="lede">Jessica Era Martin lives and works in Charlotte, North Carolina.</p>
 
   <h2>Education</h2>
   <p>MFA, Creative Writing (Poetry), Queens University of Charlotte, 2021</p>
@@ -169,6 +173,11 @@ page("cv", "CV | Jessica Era Martin", """
     <li>Former Vice President of Scholastic Chess, North Carolina Chess Association</li>
   </ul>
 </div>
+  <aside class="cv-art" aria-label="Work from the portfolio">
+    <figure><img src="/images/jess-at-the-wall.jpg" alt="Jessica in a pink dress beside her paintings on a gallery wall"><figcaption>Jessica with her paintings</figcaption></figure>
+    <figure><a href="/portfolio#figure"><img src="/images/figure/figure-blue-orange.jpg" alt="Watercolor figure seen from behind in blue, orange and yellow"></a><figcaption>Figure drawing</figcaption></figure>
+    <figure><a href="/portfolio#prints"><img src="/images/prints/make-art.jpg" alt="Yellow and purple relief print reading Make Art Not War"></a><figcaption>Relief print</figcaption></figure>
+  </aside>
   <p class="folio">31</p>
 </main>
 """)
