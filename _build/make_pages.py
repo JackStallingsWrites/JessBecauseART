@@ -10,7 +10,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
 
 MENU = """
 <header class="site-head">
-  <a class="wordmark" href="/">Jessica Era Martin</a>
+  <a class="wordmark" href="/"><img src="/images/jessbecauseart-wordmark.png" alt="Jess Because Art: Jessica Era Martin" width="946" height="150"></a>
   <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
     <span></span><span></span><span></span>
   </button>
@@ -39,6 +39,7 @@ def page(slug, title, body, body_class="", scripts=("site.js",), desc=""):
 <meta name="description" content="{desc or 'Jessica Era Martin: painter, poet and book artist in Charlotte, North Carolina.'}">
 {FONTS}
 <link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="/images/favicon.png">
 {s}
 </head>
 <body class="{body_class}">
@@ -56,7 +57,7 @@ page("index", "Jessica Era Martin", """
   <div>
     <div class="petey">
       <img src="/images/petey.jpg" alt="Petey, a striped cat stretching out on green grass under a red sky, ink and watercolor by Jessica Era Martin" width="1388" height="998">
-      <a class="bellybutton" href="/page-69" aria-label="Press Petey's bellybutton">
+      <a class="bellybutton" href="/page-69" aria-label="Press Petey's bellybutton" data-say="Woo-hoo!">
         <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 12 C78 10 92 34 88 56 C84 80 60 92 40 86 C18 80 8 58 14 38 C20 20 40 10 58 14"/></svg>
       </a>
     </div>
@@ -180,6 +181,18 @@ page("future-projects", "Future projects | Jessica Era Martin", """
       <p><a href="https://pooryorickjournal.com/martin-lead/">“Lead: Three Poems”</a> in <em>Poor Yorick</em> (2021): a marriage ending, and a family's home poisoned with lead.</p>
     </div>
   </div>
+
+  <section class="her-words">
+    <video controls playsinline preload="metadata" poster="/images/jess-why-the-residency-poster.jpg" width="540" height="960">
+      <source src="/images/jess-why-the-residency.mp4" type="video/mp4">
+      <track kind="captions" src="/images/jess-why-the-residency.vtt" srclang="en" label="English" default>
+    </video>
+    <div class="prose">
+      <h2>In her words</h2>
+      <blockquote class="pull">“…to make an entire book that is publishable in both the art world and the literary world.”</blockquote>
+      <p>Jessica at the whiteboard in December 2026, sketching this website and the book behind it.</p>
+    </div>
+  </section>
 
   <h2>Also ahead</h2>
   <ul class="ahead">

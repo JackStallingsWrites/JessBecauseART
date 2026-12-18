@@ -36,7 +36,8 @@ h3 { font-size: 1.2rem; }
   display: flex; align-items: center; justify-content: space-between;
   padding: 1.25rem clamp(1rem, 4vw, 2.5rem);
 }
-.wordmark { font-family: var(--display); font-size: 1.15rem; text-decoration: none; }
+.wordmark { display: block; text-decoration: none; }
+.wordmark img { height: clamp(26px, 4.2vw, 40px); width: auto; }
 .wordmark:hover { color: var(--ink); }
 .menu-btn {
   background: none; border: 0; padding: .5rem; cursor: pointer; color: var(--ink);
@@ -172,3 +173,25 @@ dialog.lightbox .close {
 .ahead h3 { margin: 0 0 .2rem; }
 .ahead p { margin: 0; }
 .ahead .when { color: var(--marker); font-family: var(--display); font-size: .95rem; margin-bottom: .25rem; }
+
+/* Her colors, taken from the series of four */
+:root { --teal: #1E8C86; --red: #D32F2F; --blue: #2742A6; }
+.book .choice:nth-of-type(3) { border-left-color: var(--teal); }
+.book .choice:nth-of-type(4) { border-left-color: var(--red); }
+.book .choice:nth-of-type(5) { border-left-color: var(--blue); }
+
+/* Petey says it, as Jess said he would */
+.bellybutton::after {
+  content: attr(data-say); position: absolute; left: 50%; bottom: 120%; transform: translate(-50%, 6px);
+  background: var(--paper); color: var(--marker); font-family: var(--display); font-size: 1.1rem;
+  padding: .2rem .6rem; border: 2px solid var(--marker); border-radius: 1rem 1rem 1rem .2rem;
+  white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .15s, transform .15s;
+}
+.bellybutton:hover::after, .bellybutton:focus-visible::after { opacity: 1; transform: translate(-50%, 0); }
+
+/* The clip */
+.her-words { display: grid; gap: 1.5rem; align-items: start; margin: 3rem 0 1rem; grid-template-columns: minmax(0, 1fr); }
+.her-words video { width: 100%; max-width: 340px; height: auto; background: var(--ink); border-radius: 4px; }
+@media (min-width: 52rem) { .her-words { grid-template-columns: 340px minmax(0, 1fr); gap: 2.5rem; } .her-words h2 { margin-top: 0; } }
+@media (prefers-reduced-motion: reduce) { .bellybutton::after { transition: none; } }
+.pull { margin: 0 0 1rem; padding-left: 1.25rem; border-left: 3px solid var(--marker); font-family: var(--display); font-size: 1.35rem; line-height: 1.4; }
