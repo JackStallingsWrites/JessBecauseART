@@ -224,16 +224,6 @@ page("future-projects", "Future projects | Jessica Era Martin", """
       <h3>A Winter Walk with Thoreau</h3>
       <p>Seven weeks at Camp North End with <a href="https://jackstallings.com">Taste &amp; See Jack</a>, reading Thoreau's <em>The Journal: 1837–1861</em> (NYRB Classics). Journaling, walking, and an open circle for conversation. Day and time to be announced.</p>
     </li>
-    <li>
-      <p class="when">Thursdays, 6–8 PM</p>
-      <h3>Plaza Midwood Chess Club</h3>
-      <p>Casual games for adults, every level welcome, at The Common Market, 2007 Commonwealth Avenue. <a href="https://www.charlotteonthecheap.com/plaza-midwood-chess-club">Details</a></p>
-    </li>
-    <li>
-      <p class="when">Year round</p>
-      <h3>Over the Chessboard</h3>
-      <p>Lessons, clubs, tournaments and summer camps for players of every level. <a href="https://overthechessboard.com">overthechessboard.com</a></p>
-    </li>
   </ul>
   <p class="folio">47</p>
 </main>
