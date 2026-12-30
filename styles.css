@@ -79,7 +79,7 @@ h3 { font-size: 1.2rem; }
 .petey img { width: 100%; height: auto; }
 /* bellybutton: position set per image with --bx / --by (percent of the image) */
 .bellybutton {
-  --bx: 58%; --by: 61%;
+  --bx: 36%; --by: 68.5%;
   position: absolute; left: var(--bx); top: var(--by);
   width: max(15%, 44px); aspect-ratio: 1; transform: translate(-50%, -50%);
   display: block; border-radius: 50%;
